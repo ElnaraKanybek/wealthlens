@@ -4,7 +4,7 @@ By [Elnara Kanybek](https://github.com/ElnaraKanybek)
  
 Not sure which stocks to invest in? WealthLens looks at real market data for you and sorts stocks into three easy-to-follow strategies, so you get a clear shortlist instead of a wall of numbers.
  
-## 🗺️ Overview
+##  Overview
  
 - [What It Does](#what-it-does)
 - [Built With](#️-built-with)
@@ -15,11 +15,11 @@ Not sure which stocks to invest in? WealthLens looks at real market data for you
 - [Credits](#credits)
 ## What It Does
  
-- 💰 **Split your money evenly** — picks the 10 biggest companies and tells you how many shares to buy of each with the amount you want to invest
-- 🧮 **Find "cheap" stocks** — compares companies using standard valuation checks to highlight stocks that may be underpriced relative to their earnings and growth
-- 🏦 **Find steady income stocks** — ranks companies by how much and how reliably they pay dividends (cash paid out to shareholders)
-- 📊 **Always up to date** — pulls live prices and company data automatically, no manual updating needed
-- 🧹 **Handles missing data** — if a company is missing a number, it fills the gap with a fair average instead of breaking
+-  **Split your money evenly** — picks the 10 biggest companies and tells you how many shares to buy of each with the amount you want to invest
+-  **Find "cheap" stocks** — compares companies using standard valuation checks to highlight stocks that may be underpriced relative to their earnings and growth
+-  **Find steady income stocks** — ranks companies by how much and how reliably they pay dividends (cash paid out to shareholders)
+-  **Always up to date** — pulls live prices and company data automatically, no manual updating needed
+-  **Handles missing data** — if a company is missing a number, it fills the gap with a fair average instead of breaking
 ## 🛠️ Built With
  
 - Python 3

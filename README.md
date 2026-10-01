@@ -1,4 +1,4 @@
-# 📊 WealthLens — Smart Stock Screener ~
+# 📊 WealthLens — Smart Stock Screener 
  
 By [Elnara Kanybek](https://github.com/ElnaraKanybek)
  

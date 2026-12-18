@@ -5,7 +5,7 @@ By [Elnara Kanybek](https://github.com/ElnaraKanybek)
 Not sure which stocks to invest in? WealthLens looks at real market data for you and sorts stocks into three easy-to-follow strategies, so you get a clear shortlist instead of a wall of numbers.
  
 ##  Overview
- 
+- [Why I Built This](#why-i-built-this)
 - [What It Does](#what-it-does)
 - [Built With](#️-built-with)
 - [Project Structure](#project-structure)
@@ -13,6 +13,10 @@ Not sure which stocks to invest in? WealthLens looks at real market data for you
 - [The Three Strategies, Explained](#-the-three-strategies-explained)
 - [Troubleshooting](#troubleshooting)
 - [Credits](#credits)
+
+## Why I Built This
+I wanted to understand how investors actually pick stocks, and the best way for me to learn something is to build it. WealthLens turned the strategies I was reading about into code I could run on real market data.
+
 ## What It Does
  
 -  **Split your money evenly** — picks the 10 biggest companies and tells you how many shares to buy of each with the amount you want to invest
